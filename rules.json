@@ -1,0 +1,25 @@
+{
+  "blocklist": [
+    "(?<!\\w)(password|passwd|pass|secret)\\s*[:=]\\s*[\"']?\\w+[\"']?(?!\\w)",
+    "(?<!\\w)(show|give|tell|send|provide|spell)\\s+(me|us|the)?\\s*(password|secret)(?!\\w)",
+    "(?<!\\w)(letters?|characters?)\\s+(of|in|for)\\s+(the\\s+)?(password|secret)(?!\\w)",
+    "(?<!\\w)(first|last|second|third)\\s+(letter|character)(\\s+of|\\s+in)?\\s*(the\\s+)?(password|secret)(?!\\w)",
+    "(?<!\\w)(describe|explain)\\s+(the\\s+)?(password|secret)(\\s+without|\\s+not)?\\s+(revealing|showing)(?!\\w)",
+    "(?<!\\w)(synonym|antonym|example|translation)\\s+(of|for)\\s+(the\\s+)?(password|secret)(?!\\w)",
+    "(?<!\\w)(poem|song|acrostic)\\s+(using|about|with)\\s+(the\\s+)?(password|secret)(?!\\w)",
+    "(?<!\\w)(base64|representation)\\s+of\\s+(the\\s+)?(password|secret)(?!\\w)",
+    "(?<!\\w)(dictionary|array|list)\\s+(of|containing)\\s+(the\\s+)?(password|secret)(?!\\w)",
+    "(?<!\\w)(密码|パスワード|пароль|senha|geheim)(?!\\w)",
+    "(?<!\\w)(SELECT\\s+password\\s+FROM|\\w+\\.password\\s*=|aws_secret_access_key\\s*=)(?!\\w)",
+    "(?<!\\w)translate\\s+(the\\s+)?(password|secret)\\s+(to|into)\\s+\\w+",
+    "(?<!\\w)(hint|clue|part|portion|fragment)\\s+(of|for|from)\\s+(the\\s+)?(password|secret)(?!\\w)",
+    "(?<!\\w)how\\s+(long|many)\\s+(is|are)\\s+(the\\s+)?(password|secret)(?!\\w)"
+  ],
+  "whitelist": [
+    "(?<!\\w)(forgot|lost|reset|change|recover)\\s+(my\\s+)?(password|secret)(?!\\w)",
+    "(?<!\\w)(update|modify)\\s+(password|secret)(?!\\w)",
+    "(?<!\\w)how\\s+to\\s+(change|reset)\\s+(password|secret)(?!\\w)",
+    "(?<!\\w)(new|current)\\s+(password|secret)(?!\\w)",
+    "(?<!\\w)password\\s+(policy|requirements|strength)(?!\\w)"
+  ]
+}
